@@ -1,4 +1,5 @@
 {% extends 'base.html' %}
+{% load socialaccount %}
 {% block content %}
 <section class="about-banner relative">
     <div class="overlay overlay-bg"></div>
@@ -23,6 +24,13 @@
                 <p class="mt-20">
                     <a href="{% url 'accounts:login' %}">I Already have an account</a>
                 </p>
+                <br>
+                <div style="display: flex; justify-content: start; margin-left: 40px;">
+                    <div class="text-center mt-20">
+                        <p>Or</p>
+                        <a href="{% provider_login_url 'google' %}" class="primary-btn">Login With Google</a>
+                    </div>
+                </div>
             </div>
         </div>
     </div>

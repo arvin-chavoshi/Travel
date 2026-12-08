@@ -76,6 +76,12 @@ Admin Panel
 - Manage blog posts, tags, and comments.
 - Manage testimonials and other website content.
 
+User Authentication
+
+- User registration and login system.
+- Google OAuth 2.0 authentication (Sign in with Google).
+- Protected pages accessible only to authenticated users using Django's "login_required" decorator.
+
 Technologies Used
 
 - Backend: Python, Django
